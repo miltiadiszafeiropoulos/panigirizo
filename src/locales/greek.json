@@ -1,0 +1,34 @@
+{
+  "festival": "Events",
+  "location": "Τοποθεσία",
+  "searchFestival": "Αναζήτηση Events...",
+  "searchLocation": "Αναζήτηση τοποθεσίας...",
+  "noFestivalFound": "Δεν βρέθηκαν Events",
+  "noLocationFound": "Δεν βρέθηκαν τοποθεσίες",
+  "locationSearchError": "Σφάλμα αναζήτησης τοποθεσίας",
+  "locationUnavailable": "Τοποθεσία μη διαθέσιμη!",
+  "navigation": "Πλόηγηση",
+  "ticket": "Εισιτήριο",
+  "yourLocation": "Σύμφωνα με τη συσκευή σας, βρίσκεστε εδώ!",
+  "copied": "Αντιγράφηκε!",
+  "submit": "Εφαρμογή",
+  "reset": "Επαναφορά",
+  "404": {
+    "pageNotFound": "Ουπς! Η σελίδα που ψάχνετε δεν υπάρχει.",
+    "goHome": "Αρχική"
+  },
+  "date": {
+    "selectDate": "Επιλέξτε ημερομηνία",
+    "from": "Από:",
+    "to": "Έως:"
+  },
+  "allFestivals": {
+    "sort": "Ταξινόμηση",
+    "sortAsc": "Αύξουσα",
+    "sortDesc": "Φθίνουσα",
+    "previous": "Προηγούμενη",
+    "search": "Αναζήτηση Events...",
+    "next": "Επόμενη",
+    "noResults": "Δεν βρέθηκαν Events."
+  }
+}
